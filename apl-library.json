@@ -1,0 +1,18 @@
+{
+  "name": "segno",
+  "version": "1.0.0",
+  "title": "مكتبة segno للغة APL",
+  "description": "رموز QR. كلمات عربية للغة APL تلف حزمة segno.",
+  "entry": "segno_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "segno"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "segno"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-segno"
+}
